@@ -1,0 +1,53 @@
+# usb_id	vendor	category	guidance	reference
+06cb:00df	Synaptics	stock	Try the stock fprintd setup first. If fprintd cannot open it or enrollment fails, update firmware via fwupd (LVFS testing may be needed).	https://fprint.freedesktop.org/supported-devices.html
+06cb:00f0	Synaptics	stock	Try the stock fprintd setup first. Some HP units need a firmware update via fwupd before this reader works.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00bd	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00c2	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00c4	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00c6	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00e9	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00f9	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00fc	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0100	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0103	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0104	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0106	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0107	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0108	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0109	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:010a	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:010b	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:010d	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:010e	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0123	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0124	Synaptics	stock	Try stock fprintd first. If fprintd cannot open it, this may be a Synaptics Tudor MiS unit; see the Tudor community route in README.md.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0126	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0129	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:015f	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0168	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0169	Synaptics	stock	Try stock fprintd first. If fprintd cannot open it, this may be a Synaptics Tudor MiS unit; see the Tudor community route in README.md.	https://fprint.freedesktop.org/supported-devices.html
+06cb:016c	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0173	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:0174	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:019d	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:019f	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:01a0	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:01a4	Synaptics	stock	Supported by stock libfprint / fprintd.	https://fprint.freedesktop.org/supported-devices.html
+06cb:00c9	Synaptics Tudor MiS	community	No stock libfprint driver. Use the community synaTudorMiS (native open driver) or synaTudor (vendor-driver relink) route; see README.md.	https://github.com/vojtapl/synaTudorMiS
+06cb:00e7	Synaptics Tudor MiS	community	No stock libfprint driver. Use synaTudorMiS or synaTudor; see README.md.	https://github.com/vojtapl/synaTudorMiS
+06cb:00ff	Synaptics Tudor MiS	community	Common on HP EliteBook / ProBook / Envy / Spectre. No stock libfprint driver. Use synaTudorMiS or synaTudor; see README.md.	https://github.com/vojtapl/synaTudorMiS
+06cb:00d1	Synaptics Tudor MiS	community	No stock libfprint driver. Use synaTudorMiS or synaTudor route; listed by the vendor driver but less tested.	https://github.com/Popax21/synaTudor
+06cb:00b7	Synaptics VCSFW	community	Common on HP EliteBook / ProBook / ZBook G6. No stable stock driver. See libfprint MR !626 / libfprint-validity-data and python-validity routes in README.md.	https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/626
+06cb:00cb	Synaptics VCSFW	community	HP Pavilion x360 14-dh. No stable stock driver. See libfprint MR !626 / python-validity route in README.md.	https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/626
+138a:00ab	Validity/Synaptics VCSFW	community	HP ZBook Studio x360 G5 / EliteBook 840 / 850 G5. No stable stock driver. See libfprint MR !626 / python-validity route in README.md.	https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/626
+04f3:0c4c	ELAN	community	ELAN ARM-M4 (e.g. HP Envy). Requires the ELAN community driver route (libfprint-2-tod1-elan package/PPA or depau elanmoc2 fork); see README.md.	https://gitlab.freedesktop.org/depau/libfprint/-/tree/elanmoc2
+04f3:0c00	ELAN	community	ELAN sensor covered by the ELAN MOC community driver route; see README.md.	https://gitlab.freedesktop.org/depau/libfprint/-/tree/elanmoc2
+06cb:00bb	Synaptics	no-fix	No known working Linux driver as of 2026-12 (community gap map).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+06cb:00d8	Synaptics	no-fix	No known working Linux driver as of 2026-12 (HP ProBook 430/445 G7).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+04f3:0c5e	ELAN	no-fix	No known working Linux driver as of 2026-12 (HP ProBook 450 G8).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+138a:003a	Validity	no-fix	No known working Linux driver as of 2026-12 (HP 640 G4).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+138a:0092	Validity	no-fix	No known working Linux driver as of 2026-12 (HP EliteBook 1040 G4).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+138a:003c	Validity	no-fix	No known working Linux driver as of 2026-12 (HP EliteBook 8560w).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+138a:003d	Validity	no-fix	No known working Linux driver as of 2026-12 (HP EliteBook 8770w).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+138a:003f	Validity	no-fix	No known working Linux driver as of 2026-12 (HP ZBook 15 G2 / ProBook 430).	https://github.com/jedbillyb/linux-fingerprint-drivers/blob/master/docs/unsupported-devices.md
+06cb:009a	Synaptics Metallica MIS	other	This is the ThinkPad 06cb:009a sensor. Use the dedicated fix: https://github.com/mineme3/thinkpad-synaptics-06cb-009a-fingerprint-linux	https://github.com/mineme3/thinkpad-synaptics-06cb-009a-fingerprint-linux
